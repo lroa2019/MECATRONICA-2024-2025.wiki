@@ -552,6 +552,10 @@ $$
 
 ### Reto 7: Objetos con curvas
 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/e983a7df-2bd1-41d8-8c4d-9aa20a0b0204" alt="Objetos con curvas" width="400"/>
+</div>
+
 ### Reto 8: Noche estrellada
 
 ### Reto 9: Teselación de plano
