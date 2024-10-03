@@ -470,7 +470,27 @@ $$
 \int_{a}^{b} f(x)\, dx = F(b) - F(a)
 $$
 
-
 ## L3-5: Clase Diseño 2D. Inkscape.
+### Reto 1: Dibuja un Robot con rectángulos
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/a2bee08c-6064-4967-ab0c-b29ab6ecac43" alt="Wall-e" width="400"/>
+  <img src="https://github.com/user-attachments/assets/93e5bf51-97ca-4c4f-9cf1-3d06ed22876d" alt="EVA" width="400"/>
+</div>
+
+### Reto 2: Cadena de eslabones rectangulares
+
+### Reto 3: Cadena de eslabones redondeados y sin relleno
+
+### Reto 4: Objetos con círculos y sus variantes
+
+### Reto 5: Mosaico de figuras geométricas
+
+### Reto 6: Dibuja una margarita
+
+### Reto 7: Objetos con curvas
+
+### Reto 8: Noche estrellada
+
+### Reto 9: Teselación de plano
 
 ## L6-7: Diseño 3D. FreeCAD.
