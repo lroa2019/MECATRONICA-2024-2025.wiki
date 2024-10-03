@@ -501,11 +501,14 @@ $$
 ## L3-5: Clase Diseño 2D. Inkscape.
 ### Reto 1: Dibuja un Robot con rectángulos
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/a2bee08c-6064-4967-ab0c-b29ab6ecac43" alt="Wall-e" width="400"/>
   <img src="https://github.com/user-attachments/assets/93e5bf51-97ca-4c4f-9cf1-3d06ed22876d" alt="EVA" width="400"/>
+  <img src="https://github.com/user-attachments/assets/a2bee08c-6064-4967-ab0c-b29ab6ecac43" alt="Wall-e" width="400"/>
 </div>
 
 ### Reto 2: Cadena de eslabones rectangulares
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/b1cf2435-ab2c-4fdb-97c6-2b4e2f86bf4d" alt="Cadena de eslabones rectangulares" width="400"/>
+</div>
 
 ### Reto 3: Cadena de eslabones redondeados y sin relleno
 
