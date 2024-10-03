@@ -1,4 +1,32 @@
 # Bitácora de la asignatura de Mecatrónica
+## Índice
+
+- [L2: Clase Markdown.](#l2-clase-markdown)
+  + [1. Encabezados](#1-encabezados)
+  + [2. Énfasis](#2-énfasis)
+  + [3. Listas](#3-listas)
+  + [4. Enlaces](#4-enlaces)
+  + [5. Imágenes](#5-imágenes)
+  + [6. Citas](#6-citas)
+  + [7. Código](#7-código)
+  + [8. Tablas](#8-tablas)
+  + [9. Separadores](#9-separadores)
+  + [10. Listas de Tareas](#10-listas-de-tareas)
+  + [11. Creación de Diagramas](#11-creación-de-diagramas)
+  + [12. Creación de Mapas](#12-creación-de-mapas)
+  + [13. Crear Modelos 3D en Formato STL](#13-crear-modelos-3d-en-formato-stl)
+  + [14. Escritura de Expresiones Matemáticas en Markdown](#14-escritura-de-expresiones-matemáticas-en-markdown)
+- [L3-5: Clase Diseño 2D. Inkscape.](#l3-5-clase-diseño-2d-inkscape)
+  + [Reto 1: Dibuja un Robot con rectángulos](#reto-1-dibuja-un-robot-con-rectángulos)
+  + [Reto 2: Cadena de eslabones rectangulares](#reto-2-cadena-de-eslabones-rectangulares)
+  + [Reto 3: Cadena de eslabones redondeados y sin relleno](#reto-3-cadena-de-eslabones-redondeados-y-sin-relleno)
+  + [Reto 4: Objetos con círculos y sus variantes](#reto-4-objetos-con-círculos-y-sus-variantes)
+  + [Reto 5: Mosaico de figuras geométricas](#reto-5-mosaico-de-figuras-geométricas)
+  + [Reto 6: Dibuja una margarita](#reto-6-dibuja-una-margarita)
+  + [Reto 7: Objetos con curvas](#reto-7-objetos-con-curvas)
+  + [Reto 8: Noche estrellada](#reto-8-noche-estrellada)
+  + [Reto 9: Teselación de plano](#reto-9-teselación-de-plano)
+- [L6-7: Diseño 3D. FreeCAD.](#l6-7-diseño-3d-freecad)
 
 ## L2: Clase Markdown.
 Markdown es un lenguaje de marcado ligero que facilita la escritura de texto formateado utilizando una sintaxis simple y legible. A continuación, se presenta un resumen de la sintaxis de escritura y formato básicos en Markdown.
