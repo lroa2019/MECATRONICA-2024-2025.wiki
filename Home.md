@@ -1,3 +1,476 @@
 # Bitácora de la asignatura de Mecatrónica
 
-## Clase Markdown
+## L2: Clase Markdown.
+Markdown es un lenguaje de marcado ligero que facilita la escritura de texto formateado utilizando una sintaxis simple y legible. A continuación, se presenta un resumen de la sintaxis de escritura y formato básicos en Markdown.
+
+### 1. Encabezados
+Los encabezados se crean utilizando el símbolo `#`. La cantidad de `#` indica el nivel del encabezado (de 1 a 6).
+
+```markdown
+# Encabezado 1
+## Encabezado 2
+### Encabezado 3
+#### Encabezado 4
+##### Encabezado 5
+###### Encabezado 6
+```
+
+### 2. Énfasis
+Para aplicar **negrita** o *cursiva* al texto:
+
+- **Negrita**: Rodear el texto con dos asteriscos (`**texto**`) o guiones bajos (`__texto__`).
+- *Cursiva*: Rodear el texto con un asterisco (`*texto*`) o guión bajo (`_texto_`).
+
+```markdown
+Este texto es **negrita** y este es *cursiva*.
+```
+
+### 3. Listas
+#### 3.1. Listas no ordenadas
+Usa asteriscos (`*`), guiones (`-`), o signos más (`+`) para crear listas no ordenadas.
+
+```markdown
+- Elemento 1
+- Elemento 2
+  - Sub-elemento 1
+  - Sub-elemento 2
+```
+
+#### 3.2. Listas ordenadas
+Usa números seguidos de un punto para crear listas ordenadas.
+
+```markdown
+1. Primer elemento
+2. Segundo elemento
+   1. Sub-elemento 1
+   2. Sub-elemento 2
+```
+
+### 4. Enlaces
+Para insertar enlaces, utiliza corchetes `[]` para el texto visible y paréntesis `()` para la URL.
+
+```markdown
+[Texto del enlace](https://ejemplo.com)
+```
+
+### 5. Imágenes
+La sintaxis es similar a los enlaces, pero con un signo de exclamación `!` al principio.
+
+```markdown
+![Texto alternativo](https://ruta-de-la-imagen.com/imagen.jpg)
+```
+
+### 6. Citas
+Se puede crear una cita usando el símbolo `>` al principio de una línea.
+
+```markdown
+> Esta es una cita.
+```
+
+### 7. Código
+Para mostrar código en línea, usa una sola comilla invertida \` (backtick) alrededor del código. Para bloques de código, usa tres comillas invertidas \`\`\`.
+
+```markdown
+`Código en línea`
+
+```
+
+### 8. Tablas
+Para crear tablas, usa tuberías (`|`) para separar las columnas y guiones (`-`) para definir los encabezados.
+
+```markdown
+| Encabezado 1 | Encabezado 2 |
+|--------------|--------------|
+| Fila 1 Col 1 | Fila 1 Col 2 |
+| Fila 2 Col 1 | Fila 2 Col 2 |
+```
+
+### 9. Separadores
+Para agregar una línea horizontal, usa tres guiones (`---`), asteriscos (`***`) o guiones bajos (`___`).
+
+```markdown
+---
+```
+
+### 10. Listas de Tareas
+Puedes crear listas de tareas usando corchetes `[ ]` para casillas vacías y `[x]` para tareas completadas.
+
+```markdown
+- [ ] Tarea pendiente
+- [x] Tarea completada
+```
+
+### 11. Creación de Diagramas
+Markdown no tiene soporte nativo para diagramas, pero se puede integrar con otras herramientas como [Mermaid](https://mermaid-js.github.io/) o [Graphviz](https://graphviz.org/), que permiten crear diagramas dentro de archivos Markdown. A continuación, te muestro un ejemplo con **Mermaid**.
+Para crear un diagrama con **Mermaid**, primero debes asegurarte de que la plataforma que usas (como GitHub, VSCode o algún otro visualizador Markdown) soporte esta funcionalidad.
+Tipos de Diagramas en Mermaid:
+- **Gráficos de flujo**:
+    ```mermaid
+    graph TD;
+        A-->B;
+        A-->C;
+        B-->D;
+        C-->D;
+    ```
+  
+- **Diagramas de Gantt**:
+    ```mermaid
+    gantt
+        dateFormat  YYYY-MM-DD
+        title Diagrama de Gantt Ejemplo
+        section Sección 1
+        Tarea A :a1, 2024-10-01, 3d
+        Tarea B :after a1, 5d
+    ```
+
+### 12. Creación de Mapas
+
+Markdown, por sí solo, no tiene soporte nativo para la creación de mapas. Sin embargo, puedes integrar mapas utilizando bibliotecas externas, APIs, o complementos en plataformas específicas. A continuación, te muestro algunas formas de incorporar mapas en Markdown.
+
+#### 1. Mapas con **GeoJSON**
+
+GeoJSON es un formato basado en JSON (JavaScript Object Notation) que se utiliza para representar datos geográficos. Permite describir objetos espaciales como puntos, líneas, polígonos, y sus atributos asociados. Es ampliamente compatible con muchas plataformas y bibliotecas de mapas, como Leaflet, Mapbox, y D3.js.
+
+```geojson
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "properties": {
+        "name": "New York (Manhattan)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-73.926678, 40.876916],
+            [-73.906422, 40.872244],
+            [-73.933544, 40.833550],
+            [-73.927708, 40.802631],
+            [-73.913288, 40.796394],
+            [-73.978176, 40.711610],
+            [-74.015942, 40.701720],
+            [-74.008045, 40.753235],
+            [-73.926678, 40.876916]
+          ]
+        ]
+      }
+    }
+  ]
+}
+```
+
+#### 2. Mapas con TopoJSON
+
+TopoJSON es una extensión de GeoJSON que almacena datos geoespaciales de manera más eficiente. La principal diferencia con GeoJSON es que TopoJSON representa la topología, es decir, en lugar de duplicar coordenadas para cada entidad geográfica, comparte las aristas comunes entre polígonos adyacentes. Esto reduce significativamente el tamaño del archivo, especialmente cuando se trata de grandes conjuntos de datos.
+
+```topojson
+{
+  "type": "Topology",
+  "objects": {
+    "example": {
+      "type": "GeometryCollection",
+      "geometries": [
+        {
+          "type": "Point",
+          "properties": {"city": "London"},
+          "coordinates": [-0.1278, 51.5074]
+        },
+        {
+          "type": "Point",
+          "properties": {"city": "Paris"},
+          "coordinates": [2.3522, 48.8566]
+        },
+        {
+          "type": "Point",
+          "properties": {"city": "Rome"},
+          "coordinates": [12.4964, 41.9028]
+        },
+        {
+          "type": "Point",
+          "properties": {"city": "Madrid"},
+          "coordinates": [-3.7038, 40.4168]
+        },
+        {
+          "type": "LineString",
+          "properties": {"name": "Route"},
+          "arcs": [0]
+        }
+      ]
+    }
+  },
+  "arcs": [
+    [[-0.1278, 51.5074], [2.3522, 48.8566], [12.4964, 41.9028], [-3.7038, 40.4168]]
+  ]
+}
+```
+
+### 13. Crear Modelos 3D en Formato STL
+
+Para crear un modelo 3D en formato STL, es importante entender que STL es un formato utilizado en impresión 3D que representa superficies de objetos tridimensionales usando una colección de triángulos.
+
+#### 1. Ejemplo de Código para Crear un Cubo
+
+```stl
+solid cube
+  facet normal 0 0 0
+    outer loop
+      vertex 0 0 0
+      vertex 1 0 0
+      vertex 1 1 0
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0 0 0
+      vertex 1 1 0
+      vertex 0 1 0
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 0 0 1
+      vertex 1 0 1
+      vertex 1 1 1
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 0 0 1
+      vertex 1 1 1
+      vertex 0 1 1
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 1 0 0
+      vertex 1 1 0
+      vertex 1 1 1
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 1 0 0
+      vertex 1 1 1
+      vertex 1 0 1
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 0 0 0
+      vertex 0 1 0
+      vertex 0 1 1
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 0 0 0
+      vertex 0 1 1
+      vertex 0 0 1
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 1 0
+      vertex 1 1 0
+      vertex 1 1 1
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 1 0
+      vertex 1 1 1
+      vertex 0 1 1
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 0 0
+      vertex 1 0 0
+      vertex 1 0 1
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 0 0
+      vertex 1 0 1
+      vertex 0 0 1
+    endloop
+  endfacet
+endsolid cube
+```
+
+#### 2. Ejemplo de Código para Crear una Pirámide
+```stl
+solid pyramid
+  facet normal 0 0 0
+    outer loop
+      vertex 0 0 0
+      vertex 1 0 0
+      vertex 0.5 0.5 1  // Vértice superior
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 1 0 0
+      vertex 1 1 0
+      vertex 0.5 0.5 1
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 1 1 0
+      vertex 0 1 0
+      vertex 0.5 0.5 1
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0 1 0
+      vertex 0 0 0
+      vertex 0.5 0.5 1
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 0 0 0
+      vertex 1 0 0
+      vertex 1 1 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 0 0 0
+      vertex 1 1 0
+      vertex 0 1 0
+    endloop
+  endfacet
+endsolid pyramid
+```
+
+#### 3. Ejemplo de Código para Crear un Prisma Rectangular
+```stl
+solid rectangular_prism
+  facet normal 0 0 0
+    outer loop
+      vertex 0 0 0
+      vertex 1 0 0
+      vertex 1 2 0
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0 0 0
+      vertex 1 2 0
+      vertex 0 2 0
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 0 0 1
+      vertex 1 0 1
+      vertex 1 2 1
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 0 0 1
+      vertex 1 2 1
+      vertex 0 2 1
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 1 0 0
+      vertex 1 2 0
+      vertex 1 2 1
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 1 0 0
+      vertex 1 2 1
+      vertex 1 0 1
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 0 0 0
+      vertex 0 2 0
+      vertex 0 2 1
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 0 0 0
+      vertex 0 2 1
+      vertex 0 0 1
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 2 0
+      vertex 1 2 0
+      vertex 1 2 1
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 2 0
+      vertex 1 2 1
+      vertex 0 2 1
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 0 0
+      vertex 1 0 0
+      vertex 1 0 1
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 0 0
+      vertex 1 0 1
+      vertex 0 0 1
+    endloop
+  endfacet
+endsolid rectangular_prism
+```
+
+### 14. Escritura de Expresiones Matemáticas en Markdown
+
+Markdown estándar no incluye soporte nativo para fórmulas matemáticas, pero puedes usar **LaTeX** para escribir expresiones matemáticas en plataformas que lo soporten, como GitHub, Jupyter Notebooks o algunas implementaciones de Markdown.
+
+#### Expresiones Matemáticas en Línea
+
+Para escribir expresiones matemáticas en línea, rodea la fórmula con un solo signo de dólar `$`. Ejemplo:
+
+```markdown
+Este es un ejemplo de una fórmula en línea: $E = mc^2$
+```
+
+Esto generará: `E = mc^2`
+
+#### Expresiones Matemáticas en Bloque
+
+Para escribir ecuaciones en formato de bloque, usa dos signos de dólar `$$`. Ejemplo:
+
+```markdown
+$$
+\int_{a}^{b} f(x)\, dx = F(b) - F(a)
+$$
+```
+
+Esto generará:
+
+$$
+\int_{a}^{b} f(x)\, dx = F(b) - F(a)
+$$
+
+
+## L3-5: Clase Diseño 2D. Inkscape.
+
+## L6-7: Diseño 3D. FreeCAD.
