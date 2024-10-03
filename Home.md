@@ -37,6 +37,12 @@
   + [Reto 7: Anillo diablillo](#reto-7-anillo-diablillo)
   + [Reto 8: Pieza retro: Marcianito del space invaders](#reto-8-pieza-retro-marcianito-del-space-invaders)
 - [L7: Diseño 3D. Croquis](#l7-diseño-3d-croquis)
+  + [Reto 1: Moneda Corazón SVG](#reto-1-moneda-corazón-svg)
+  + [Reto 2: Cabeza de robot](#reto-2-cabeza-de-robot)
+  + [Reto 3: Pieza de mecano](#reto-3-pieza-de-mecano)
+  + [Reto 4: Soporte para móvil](#reto-4-soporte-para-móvil)
+  + [Reto 5: Ficha](#reto-5-ficha)
+  + [Reto 6: Tope con tornillo y tuerca](#reto-6-tope-con-tornillo-y-tuerca)
 
 ## L2: Clase Markdown.
 Markdown es un lenguaje de marcado ligero que facilita la escritura de texto formateado utilizando una sintaxis simple y legible. A continuación, se presenta un resumen de la sintaxis de escritura y formato básicos en Markdown.
@@ -571,3 +577,15 @@ $$
 ### Reto 8: Pieza retro: Marcianito del space invaders
 
 ## L7: Diseño 3D. Croquis
+
+### Reto 1: Moneda Corazón SVG
+
+### Reto 2: Cabeza de robot
+
+### Reto 3: Pieza de mecano
+
+### Reto 4: Soporte para móvil
+
+### Reto 5: Ficha
+
+### Reto 6: Tope con tornillo y tuerca
