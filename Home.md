@@ -512,6 +512,10 @@ $$
 
 ### Reto 3: Cadena de eslabones redondeados y sin relleno
 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/11b418c6-0ba6-421f-a970-aa39a7f6ad72" alt="Cadena de eslabones redondeados y sin relleno" width="400"/>
+</div>
+
 ### Reto 4: Objetos con círculos y sus variantes
 
 ### Reto 5: Mosaico de figuras geométricas
