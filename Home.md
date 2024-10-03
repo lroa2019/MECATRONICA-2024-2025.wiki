@@ -16,7 +16,7 @@
   + [12. Creación de Mapas](#12-creación-de-mapas)
   + [13. Crear Modelos 3D en Formato STL](#13-crear-modelos-3d-en-formato-stl)
   + [14. Escritura de Expresiones Matemáticas en Markdown](#14-escritura-de-expresiones-matemáticas-en-markdown)
-- [L3-5: Clase Diseño 2D. Inkscape.](#l3-5-clase-diseño-2d-inkscape)
+- [L3-4: Clase Diseño 2D. Inkscape.](#l3-4-clase-diseño-2d-inkscape)
   + [Reto 1: Dibuja un Robot con rectángulos](#reto-1-dibuja-un-robot-con-rectángulos)
   + [Reto 2: Cadena de eslabones rectangulares](#reto-2-cadena-de-eslabones-rectangulares)
   + [Reto 3: Cadena de eslabones redondeados y sin relleno](#reto-3-cadena-de-eslabones-redondeados-y-sin-relleno)
@@ -26,7 +26,17 @@
   + [Reto 7: Objetos con curvas](#reto-7-objetos-con-curvas)
   + [Reto 8: Noche estrellada](#reto-8-noche-estrellada)
   + [Reto 9: Teselación de plano](#reto-9-teselación-de-plano)
-- [L6-7: Diseño 3D. FreeCAD.](#l6-7-diseño-3d-freecad)
+- [L5: Técnicas de diseño 2D](#l5-técnicas-de-diseño-2d)
+- [L6: Diseño 3D. FreeCAD](#l6-7-diseño-3d-freecad)
+  + [Reto 1: Vistas](#reto-1-vistas)
+  + [Reto 2: Traslaciones y rotaciones](#reto-2-traslaciones-y-rotaciones)
+  + [Reto 3: Pieza de mecano](#reto-3-pieza-de-mecano)
+  + [Reto 4: Portapendrives](#reto-4-portapendrives)
+  + [Reto 5: Castillo](#reto-5-castillo)
+  + [Reto 6: Anillo osito](#reto-6-anillo-osito)
+  + [Reto 7: Anillo diablillo](#reto-7-anillo-diablillo)
+  + [Reto 8: Pieza retro: Marcianito del space invaders](#reto-8-pieza-retro-marcianito-del-space-invaders)
+- [L7: Diseño 3D. Croquis](#l7-diseño-3d-croquis)
 
 ## L2: Clase Markdown.
 Markdown es un lenguaje de marcado ligero que facilita la escritura de texto formateado utilizando una sintaxis simple y legible. A continuación, se presenta un resumen de la sintaxis de escritura y formato básicos en Markdown.
@@ -498,7 +508,7 @@ $$
 \int_{a}^{b} f(x)\, dx = F(b) - F(a)
 $$
 
-## L3-5: Clase Diseño 2D. Inkscape.
+## L3-4: Clase Diseño 2D. Inkscape.
 ### Reto 1: Dibuja un Robot con rectángulos
 <div align="center">
   <img src="https://github.com/user-attachments/assets/93e5bf51-97ca-4c4f-9cf1-3d06ed22876d" alt="EVA" width="400"/>
@@ -518,9 +528,21 @@ $$
 
 ### Reto 4: Objetos con círculos y sus variantes
 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/0f29f8af-7da4-47d1-92db-bd48ef6fd87c" alt="Objetos con círculos y sus variantes" width="400"/>
+</div>
+
 ### Reto 5: Mosaico de figuras geométricas
 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/770652aa-989e-4bc9-9a90-c5687f14dc84" alt="Mosaicos de figuras geométricas" width="400"/>
+</div>
+
 ### Reto 6: Dibuja una margarita
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/42818c14-bba3-49ca-a2f6-5b33451ccbbc" alt="Dibuja una margarita" width="400"/>
+</div>
 
 ### Reto 7: Objetos con curvas
 
@@ -528,4 +550,24 @@ $$
 
 ### Reto 9: Teselación de plano
 
-## L6-7: Diseño 3D. FreeCAD.
+## L5: Técnicas de diseño 2D
+
+## L6: Diseño 3D. FreeCAD
+
+### Reto 1: Vistas
+
+### Reto 2: Traslaciones y rotaciones
+
+### Reto 3: Pieza de mecano
+
+### Reto 4: Portapendrives
+
+### Reto 5: Castillo
+
+### Reto 6: Anillo osito
+
+### Reto 7: Anillo diablillo
+
+### Reto 8: Pieza retro: Marcianito del space invaders
+
+## L7: Diseño 3D. Croquis
