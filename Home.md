@@ -558,6 +558,10 @@ $$
 
 ### Reto 8: Noche estrellada
 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/95391ed7-b8f1-4c13-bbd8-604ae541c75c" alt="Noche estrellada" width="600"/>
+</div>
+
 ### Reto 9: Teselación de plano
 
 ## L5: Técnicas de diseño 2D
