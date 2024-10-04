@@ -564,6 +564,10 @@ $$
 
 ### Reto 9: Teselación de plano
 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/6d98b41f-45ef-44b4-b0f3-bf4e518d855e" alt="Teselación de plano" width="600"/>
+</div>
+
 ## L5: Técnicas de diseño 2D
 
 ## L6: Diseño 3D. FreeCAD
