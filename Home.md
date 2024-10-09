@@ -516,12 +516,14 @@ $$
 
 ## L3-4: Clase Diseño 2D. Inkscape.
 ### Reto 1: Dibuja un Robot con rectángulos
+
 <div align="center">
   <img src="https://github.com/user-attachments/assets/93e5bf51-97ca-4c4f-9cf1-3d06ed22876d" alt="EVA" width="400"/>
   <img src="https://github.com/user-attachments/assets/a2bee08c-6064-4967-ab0c-b29ab6ecac43" alt="Wall-e" width="400"/>
 </div>
 
 ### Reto 2: Cadena de eslabones rectangulares
+
 <div align="center">
   <img src="https://github.com/user-attachments/assets/b1cf2435-ab2c-4fdb-97c6-2b4e2f86bf4d" alt="Cadena de eslabones rectangulares" width="400"/>
 </div>
@@ -659,13 +661,45 @@ Asegúrate de que ya tienes los dos objetos que deseas usar:
 
 ### Reto 4: Portapendrives
 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/f104aebb-ca21-4e3a-9891-d8c5c19512ba" alt="Portapendrives" width="800"/>
+</div>
+
 ### Reto 5: Castillo
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/e306236b-5d64-4e67-b38c-ebeb928e918b" alt="Castillo de la Reina" width="800"/>
+</div>
 
 ### Reto 6: Anillo osito
 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/c400a7f7-168c-49dd-83b0-580404bfcb15" alt="Anillo Oso" width="800"/>
+</div>
+
 ### Reto 7: Anillo diablillo
 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/a6be4ab0-d063-4719-8e86-e99f89844a73" alt="Anillo Diablo" width="800"/>
+</div>
+
 ### Reto 8: Pieza retro: Marcianito del space invaders
+
+Para cambiar el color de una **cara específica** de un objeto en FreeCAD, puedes usar la opción de **apariencia** en las propiedades del objeto. A continuación te explico cómo hacerlo:
+
+#### Paso 1: Seleccionar el objeto
+1. **Selecciona el objeto** en la vista 3D o en el árbol de objetos (en el panel izquierdo).
+   
+#### Paso 2: Seleccionar la cara específica
+1. **Haz clic derecho** sobre el objeto seleccionado en la vista 3D.
+2. En el menú desplegable, selecciona **Appearance** (Apariencia).
+
+#### Paso 3: Modificar la apariencia
+1. En la ventana emergente de **Apariencia**, busca la sección que te permite cambiar el color de la **Shape Color** (Color de la forma). Sin embargo, esta opción cambia el color de todo el objeto. Para cambiar solo una cara específica, sigue el siguiente paso.
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/be28024a-d60e-4f8e-9612-1ae8f0a05232" alt="MONEDA" width="800"/>
+</div>
 
 ## L7: Diseño 3D. Croquis
 
