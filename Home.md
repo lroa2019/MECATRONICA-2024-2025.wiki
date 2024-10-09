@@ -574,9 +574,88 @@ $$
 
 ### Reto 1: Vistas
 
+#### 1. **Abrir vistas adicionales**:
+   - Ve al menú superior **"View" (Vista)** y selecciona **"Create new view" (Crear nueva vista)** para abrir dos vistas adicionales.
+   - Así tendrás tres ventanas visibles.
+
+#### 2. **Organizar las ventanas**:
+   - Ve al menú superior **"Windows" (Ventanas)** y selecciona **"Title" (Título)** para colocar las tres ventanas abiertas a la vez en la pantalla.
+   - Arrastra y ajusta cada ventana dentro del espacio de trabajo de FreeCAD para que se acomoden como en la imagen.
+
+#### 3. **Asignar las vistas correctas**:
+   - **Vista Frontal**: Selecciona la cara frontal.
+   - **Vista Superior**: Selecciona la parte superior del cubo de vistas.
+   - **Vista Lateral**: Selecciona el lado derecho del cubo de vistas.
+
+#### 4. **Guardar la disposición**:
+   - Si deseas mantener esta disposición para futuros proyectos, puedes guardar la disposición de ventanas desde el menú **"View" -> "Save View State" (Guardar estado de vista)**.
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/3cda2fd8-4117-4387-b78c-9afa7c2d355d" alt="Imagen 3 Vistas" width="1000"/>
+</div>
+
 ### Reto 2: Traslaciones y rotaciones
 
+#### Opción 1: Usar la herramienta de **Transformar** desde el menú contextual:
+1. **Selecciona el objeto** que deseas mover en la vista 3D o en el árbol de objetos (a la izquierda de la pantalla).
+2. Haz **clic derecho** sobre el objeto seleccionado.
+3. En el menú desplegable, selecciona **Transformar**. 
+
+Esto abrirá un conjunto de flechas y arcos alrededor del objeto, que te permitirá moverlo en los ejes X, Y, Z (flechas) o rotarlo alrededor de esos ejes (arcos circulares).
+
+#### Opción 2: Usar la herramienta de **Mover** desde el menú "Edit":
+1. Selecciona el objeto que quieres mover.
+2. Ve al menú superior y selecciona **Edit** (Editar) -> **Placement** (Colocación).
+
+Se abrirá una ventana donde puedes modificar la posición exacta del objeto en los ejes X, Y y Z, así como rotarlo en los tres ejes.
+
+#### Opción 3: Modificar directamente en el panel de propiedades:
+1. Selecciona el objeto en el árbol de objetos.
+2. Ve al panel de **Data** (Datos) en la parte inferior izquierda de la pantalla.
+3. En la propiedad **Placement** (Colocación), haz clic en los tres puntos **[...]** que aparecen a la derecha.
+
+Esto te abrirá una ventana donde puedes ajustar la **Posición** y **Rotación** del objeto manualmente.
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/c7bf9f11-3189-42ee-8ea0-1f975853fb4a" alt="03-bottle-can-euro" width="400"/>
+</div>
+
 ### Reto 3: Pieza de mecano
+
+#### Paso 1: Crear los objetos
+Asegúrate de que ya tienes los dos objetos que deseas usar:
+- El **objeto principal** (del cual se va a sustraer).
+- El **objeto que se va a restar** (que será utilizado para hacer el recorte o hueco).
+
+#### Paso 2: Seleccionar los objetos
+1. En la vista de árbol (a la izquierda), selecciona **primero el objeto principal (al cual le quieres hacer el recorte)**.
+2. Luego, mantén presionada la tecla **Ctrl** y selecciona el **objeto que quieres restar** (el objeto que hará el hueco).
+
+#### Paso 3: Aplicar la operación booleana de diferencia
+1. Ve a **Part** (Parte) en el menú superior y selecciona **Boolean** (Booleana).
+2. En la ventana de **Boolean**, selecciona la opción **Cut** (Cortar).
+   - El primer objeto que seleccionaste (el objeto principal) estará en la sección de "Base" (base).
+   - El segundo objeto que seleccionaste (el que será restado) aparecerá en la sección de "Tool" (herramienta).
+
+#### Paso 4: Usar el Módulo **Draft**
+1. Cambia al módulo **Draft** desde la lista desplegable de los Workbenchs en la parte superior de la pantalla.
+2. Selecciona la herramienta **Dimensión** o **Cota** (el ícono es una flecha doble con dos líneas).
+3. En la vista 3D, selecciona los dos puntos entre los cuales quieres mostrar la medida:
+   - Haz clic en el primer punto (o vértice).
+   - Luego, haz clic en el segundo punto (o vértice) que quieres medir.
+4. Mueve el cursor para posicionar la cota en el lugar deseado y haz clic para colocarla.
+
+#### Paso 5: Ajustar la orientación de las cotas en el Módulo **Draft**:
+
+1. Haz clic en la cota (dimensión) que deseas ajustar en el espacio 3D o en la vista de árbol en el panel izquierdo.
+
+2. Modificar las propiedades de la cota:
+   - En la parte inferior izquierda, donde dice **Edit** (Editar), busca las propiedades de la cota. 
+   - Encuentra la propiedad **"Flip Text"** y cambiar a true.
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/8fdd4d1f-1df4-45a1-96cc-e78f14d1f6f9" alt="Pieza de mecano" width="800"/>
+</div>
 
 ### Reto 4: Portapendrives
 
