@@ -714,3 +714,8 @@ Para cambiar el color de una **cara específica** de un objeto en FreeCAD, puede
 ### Reto 5: Ficha
 
 ### Reto 6: Tope con tornillo y tuerca
+
+
+# Modelo 3D interactivo
+
+Puedes visualizar el modelo 3D exportado a STL [aquí](/home/lroa/Documents/MECATRONICA/MONEDA.stl).
